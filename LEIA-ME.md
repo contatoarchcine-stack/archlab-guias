@@ -6,7 +6,7 @@ Link fixo da bio (TikTok, YouTube e Instagram). Estilo "central de material" (re
 - `guias.json`: a lista de guias (palavra, título, resumo, missões, páginas, data). A página se monta a partir dele.
 - `guias/`: os PDFs. `capas/`: a 1ª página de cada PDF. `reels/`: a capa 3:4 de cada reel.
 - `novo_guia.sh`: entra um guia novo em um comando.
-- Link direto para um guia: `.../?g=PISO` (abre a página do guia).
+- A página sempre abre na lista de guias (um link com `?g=` também cai na lista). Tocar num card abre a página do guia, com "Voltar para a central de guias" no topo.
 
 ## Guia novo (2 minutos)
 1. O PDF precisa estar em `~/Claude/archlab-ia/guias/PALAVRA/Guia_PALAVRA_ArchLab.pdf`.

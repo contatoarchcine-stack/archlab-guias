@@ -157,9 +157,11 @@ footer a:hover{color:var(--branco)}
 .sheet.on{opacity:1;visibility:visible;transition:opacity .4s var(--curve)}
 .sheet-in{max-width:640px;margin:0 auto;padding:24px 16px 64px;transform:translateY(32px);transition:transform .6s var(--curve)}
 .sheet.on .sheet-in{transform:none}
-.close{position:sticky;top:16px;z-index:2;display:flex;justify-content:flex-end}
-.close button{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:9999px;border:1px solid var(--linha);background:rgba(28,25,23,.9);color:var(--branco);transition:border-color .3s var(--curve)}
-.close button:hover{border-color:var(--camelo)}
+.close{position:sticky;top:16px;z-index:2;display:flex;justify-content:flex-start}
+.close button{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:9999px;background:var(--areia);color:var(--preto);font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:background-color .3s var(--curve),transform .3s var(--curve)}
+.close button:hover{background:var(--branco)}
+.close button:active{transform:scale(.98)}
+.back-all{display:flex;justify-content:center;margin-top:24px}
 .close svg{width:16px;height:16px}
 .d-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px;margin-top:24px}
 .d-head .mono{color:var(--camelo)}
@@ -271,6 +273,7 @@ let guias = [], ultimoFoco = null;
 const sem = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().trim();
 const seta = '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66 133.66l-72 72a8 8 0 0 1-11.32-11.32L196.69 136H40a8 8 0 0 1 0-16h156.69l-58.35-58.34a8 8 0 0 1 11.32-11.32l72 72a8 8 0 0 1 0 11.32Z"/></svg>';
 const baixa = '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 144v64a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8v-64a8 8 0 0 1 16 0v56h160v-56a8 8 0 0 1 16 0Zm-101.66 5.66a8 8 0 0 0 11.32 0l40-40a8 8 0 0 0-11.32-11.32L136 124.69V32a8 8 0 0 0-16 0v92.69L93.66 98.34a8 8 0 0 0-11.32 11.32Z"/></svg>';
+const voltar = '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8H59.31l58.35 58.34a8 8 0 0 1-11.32 11.32l-72-72a8 8 0 0 1 0-11.32l72-72a8 8 0 0 1 11.32 11.32L59.31 120H216a8 8 0 0 1 8 8Z"/></svg>';
 const xis = '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M205.66 194.34a8 8 0 0 1-11.32 11.32L128 139.31l-66.34 66.35a8 8 0 0 1-11.32-11.32L116.69 128 50.34 61.66a8 8 0 0 1 11.32-11.32L128 116.69l66.34-66.35a8 8 0 0 1 11.32 11.32L139.31 128Z"/></svg>';
 const pdf = g => `guias/Guia_${g.palavra}_ArchLab.pdf`;
 
@@ -306,7 +309,7 @@ function abrir(k, push){
   if (!g) return;
   ultimoFoco = document.activeElement;
   d.innerHTML = `
-    <div class="close"><button type="button" id="fechar" class="body-6">${xis} Fechar</button></div>
+    <div class="close"><button type="button" id="fechar" class="button-md">${voltar} Voltar para a central de guias</button></div>
     <div class="d-head">
       <p class="mono">//ArchLab IA · IA além do render</p>
       <h2 class="heading-4" id="d-title">${g.titulo}</h2>
@@ -337,10 +340,12 @@ function abrir(k, push){
     <div class="d-follow">
       <p class="body-6">Um reel novo, um guia novo.</p>
       <a class="pill mono" href="${IG}" target="_blank" rel="noopener">Siga <b>@archlab.ia</b> ${seta}</a>
-    </div>`;
+    </div>
+    <div class="back-all"><button type="button" class="pill mono" id="fechar2">${voltar} Ver todos os guias</button></div>`;
   document.title = `${g.palavra} · Central de guias ArchLab IA`;
   sheet.classList.add('on'); document.body.classList.add('lock'); sheet.scrollTop = 0;
   $('fechar').addEventListener('click', () => fechar(true));
+  $('fechar2').addEventListener('click', () => fechar(true));
   $('fechar').focus({preventScroll:true});
   if (push) history.pushState({g:g.palavra}, '', `?g=${g.palavra}`);
 }
@@ -376,8 +381,8 @@ fetch('guias.json', {cache:'no-cache'})
   .then(j => {
     guias = j.sort((a,b) => b.data.localeCompare(a.data));
     render();
-    const k = new URLSearchParams(location.search).get('g') || location.hash.slice(1);
-    if (k && guias.some(g => g.palavra === sem(k))) abrir(k, false);
+    /* A página sempre abre na lista de guias, mesmo vindo de um link antigo com ?g= */
+    if (location.search || location.hash) history.replaceState(null, '', './');
   })
   .catch(() => {
     grid.innerHTML = ''; empty.classList.add('on');
