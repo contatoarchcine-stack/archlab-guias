@@ -1,4 +1,5 @@
 [
+  {"palavra": "BANHEIRO", "titulo": "Banheiro novo que não vaza no vizinho", "resumo": "A ordem da impermeabilização, do contrapiso com caimento ao teste de três dias, o que cada foto da obra precisa mostrar e o prompt para o Claude conferir cada etapa.", "missoes": 7, "paginas": 15, "data": "2026-12-06"},
   {"palavra": "PISO", "titulo": "Cinco ou seis caixas de piso?", "resumo": "A conta do piso em quatro passos (chão, rodapé, 10% de corte e caixas), três cômodos resolvidos e o prompt para o Claude calcular a casa inteira.", "missoes": 6, "paginas": 14, "data": "2026-12-05"},
   {"palavra": "MANUAL", "titulo": "Manual da casa entregue com a chave", "resumo": "Material, como limpar, o que nunca usar, manutenção e fornecedores, montado no Claude para entregar junto com a obra.", "missoes": 7, "paginas": 19, "data": "2026-12-01"},
   {"palavra": "OBRA", "titulo": "Relatório da obra que o cliente abre no celular", "resumo": "As fotos e as anotações da visita viram o relatório semanal, em PDF ou numa página, com os pedidos prontos.", "missoes": 7, "paginas": 20, "data": "2026-11-30"},
