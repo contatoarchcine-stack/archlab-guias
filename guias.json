@@ -1,4 +1,5 @@
 [
+  {"palavra": "HONORARIO", "titulo": "Honorário sem chute", "resumo": "O custo da hora e o preço mínimo com os números do escritório, e a conferência do próximo orçamento antes de mandar.", "missoes": 6, "paginas": 17, "data": "2026-12-07"},
   {"palavra": "CRONOGRAMA", "titulo": "Cronograma que o cliente abre no celular", "resumo": "Cada etapa da obra, a data, o que já foi feito e o que depende do cliente, numa página atualizada toda semana.", "missoes": 7, "paginas": 19, "data": "2026-12-07"},
   {"palavra": "MEMORIA", "titulo": "Memória da obra", "resumo": "Cada aprovação do cliente guardada num projeto do Claude, para achar a decisão com data e origem quando alguém esquece.", "missoes": 7, "paginas": 17, "data": "2026-12-07"},
   {"palavra": "ALTERACAO", "titulo": "Alteração com registro", "resumo": "O áudio do cliente pedindo mudança vira registro, lista do que a mudança mexe e aprovação por escrito, numa planilha que o Claude monta.", "missoes": 7, "paginas": 17, "data": "2026-12-07"},
