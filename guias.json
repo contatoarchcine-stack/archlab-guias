@@ -1,4 +1,5 @@
 [
+  {"palavra": "MEMORIA", "titulo": "Memória da obra", "resumo": "Cada aprovação do cliente guardada num projeto do Claude, para achar a decisão com data e origem quando alguém esquece.", "missoes": 7, "paginas": 17, "data": "2026-12-07"},
   {"palavra": "ALTERACAO", "titulo": "Alteração com registro", "resumo": "O áudio do cliente pedindo mudança vira registro, lista do que a mudança mexe e aprovação por escrito, numa planilha que o Claude monta.", "missoes": 7, "paginas": 17, "data": "2026-12-07"},
   {"palavra": "BRIEFING", "titulo": "O Claude te sabatina antes da reunião", "resumo": "Três skills grátis, como instalar, o caminho sem instalar e os pedidos prontos para chegar à reunião com o briefing completo.", "missoes": 7, "paginas": 20, "data": "2026-12-07"},
   {"palavra": "LINKEDIN", "titulo": "11 skills do Claude para o LinkedIn", "resumo": "Instalação, o caminho sem instalar e os pedidos prontos para perfil, plano da semana, convite e resposta.", "missoes": 7, "paginas": 23, "data": "2026-12-07"},
