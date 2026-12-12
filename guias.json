@@ -1,4 +1,5 @@
 [
+  {"palavra": "ENTREGA", "titulo": "As fotos da obra viram o manual", "resumo": "As fotos da vistoria e o memorial no Google Drive viram o manual de uso e manutenção de cada ambiente, com o que completar e o PDF com a marca do escritório.", "missoes": 6, "paginas": 14, "data": "2026-12-12"},
   {"palavra": "QUANTITATIVO", "titulo": "Quantitativo pela planta em PDF", "resumo": "A planta cotada em PDF no Claude: piso, rodapé e pintura por cômodo, o que falta conferir e a estimativa de caixas e galões, com a sala do vídeo resolvida.", "missoes": 5, "paginas": 13, "data": "2026-12-12"},
   {"palavra": "RELATORIO", "titulo": "Foto da obra × planta", "resumo": "A pasta da obra no Google Drive, o conector no Claude, o pedido pelo microfone e o prompt do relatório de divergências, com modelo de nomes.", "missoes": 6, "paginas": 14, "data": "2026-12-07"},
   {"palavra": "MUSE", "titulo": "O que pedir ao Muse", "resumo": "5 pedidos prontos para o agente da Meta no escritório: triagem, fornecedor, cobrança e visita, com a sua aprovação.", "missoes": 5, "paginas": 13, "data": "2026-12-07"},
